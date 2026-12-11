@@ -1,31 +1,74 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Crewtide Status (status.crewtide.app), built on Upptime (MIT). See README-crewtide.md before changing anything.
+# Every check is a plain GET of a public page: nothing is created, no API calls, no App Check.
+owner: Kinetic-Coast-Studios-LLC
+repo: crewtide-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Website
+    url: https://crewtide.app/
+    icon: https://status.crewtide.app/favicon.svg
+  - name: Booking pages
+    url: https://crewtide.crewtide.app/
+    icon: https://status.crewtide.app/favicon.svg
+  - name: Staff sign-in
+    url: https://crewtide.crewtide.app/login
+    icon: https://status.crewtide.app/favicon.svg
+  - name: Public demo
+    url: https://demo.crewtide.app/
+    icon: https://status.crewtide.app/favicon.svg
+
+# No assignees: HQ's hourly routine reads open incident issues and asks the owner before any outage email.
+
+i18n:
+  footer: "Questions? Email [contact@crewtide.app](mailto:contact@crewtide.app) · [Back to crewtide.app](https://crewtide.app/)"
+  incidentViewOnGitHub: "Incident details"
+  allSystemsOperational: "All Crewtide systems are working"
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.crewtide.app
+  name: Crewtide Status
+  logoUrl: https://status.crewtide.app/logo.svg
+  logoHref: https://status.crewtide.app/
+  favicon: https://status.crewtide.app/apple-touch-icon.png
+  faviconSvg: https://status.crewtide.app/favicon.svg
+  theme: light
+  introTitle: "Crewtide status"
+  introMessage: "Live status of Crewtide's website, booking pages, staff sign-in and public demo, checked every 5 minutes."
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: Back to crewtide.app
+      href: https://crewtide.app/
+  metaTags:
+    - name: robots
+      content: noindex, nofollow
+    - name: theme-color
+      content: "#0B3C46"
+  customHeadHtml: >-
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="preload" href="/fonts/sora-latin-v17.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/dm-sans-latin-v17.woff2" as="font" type="font/woff2" crossorigin>
+  css: >-
+    @font-face { font-family: "Sora"; font-style: normal; font-weight: 600 700; font-display: swap; src: url("/fonts/sora-latin-v17.woff2") format("woff2"); }
+    @font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("/fonts/dm-sans-latin-v17.woff2") format("woff2"); }
+    :root { --body-background-color: #FFFFFF; --body-text-color: #12262B; --card-background-color: #FFFFFF;
+    --nav-background-color: #0B3C46; --nav-border-bottom-color: #0B3C46; --nav-current-border-bottom-color: #FF6A4D;
+    --card-border-color: #D3E3E0; --down-border-left-color: #C8372D; --down-background-color: #FDECEA;
+    --degraded-border-left-color: #B7791F; --up-border-left-color: #3F8F8A; --tag-color: #FFFFFF;
+    --tag-up-background-color: #2E6E6A; --tag-down-background-color: #C8372D; --tag-degraded-background-color: #B7791F;
+    --change-background-color: #E7F2F0; --error-button-border-color: #0B3C46; --error-button-background-color: #0B3C46;
+    --error-button-color: #FFFFFF; --submit-button-border-color: #0B3C46; --submit-button-background-color: #0B3C46;
+    --submit-button-color: #FFFFFF; }
+    body { font-family: "DM Sans", "Segoe UI", system-ui, sans-serif; font-size: 17px; line-height: 1.6; color: #12262B; }
+    h1, h2, h3, h4 { font-family: "Sora", "Segoe UI", system-ui, sans-serif; color: #0B3C46; letter-spacing: -0.02em; }
+    a { color: #2E6E6A; }
+    nav { background: #0B3C46; border-bottom: 0; }
+    nav a, nav .logo div { color: #E7F2F0 !important; }
+    nav a:hover { color: #FFFFFF !important; }
+    nav .logo div { font-family: "Sora", "Segoe UI", system-ui, sans-serif; font-weight: 700; font-size: 1.35rem; letter-spacing: -0.03em; text-transform: lowercase; }
+    nav .logo img { height: 34px !important; border-radius: 0 !important; margin-right: 8px !important; }
+    nav [aria-current] { border-bottom-color: #FF6A4D; }
+    article { border-radius: 14px; box-shadow: 0 1px 2px rgba(11,60,70,.06), 0 8px 24px rgba(11,60,70,.08); }
+    .tag { border-radius: 999px; font-weight: 700; }
+    footer { opacity: 1; color: #4A5E63; padding-bottom: 2rem; }
+    @media (max-width: 640px) { nav a { padding: 1.1rem .9rem !important; } nav .logo { margin-right: .5rem !important; } nav .logo div { font-size: 1.1rem; } }
