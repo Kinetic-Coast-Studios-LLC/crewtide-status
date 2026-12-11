@@ -46,11 +46,11 @@ status-website:
       content: "#0B3C46"
   customHeadHtml: >-
     <meta name="robots" content="noindex, nofollow">
-    <link rel="preload" href="/fonts/sora-latin-v17.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/dm-sans-latin-v17.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/sora-latin-v17.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/dm-sans-latin-v17.woff2" as="font" type="font/woff2" crossorigin>
   css: >-
-    @font-face { font-family: "Sora"; font-style: normal; font-weight: 600 700; font-display: swap; src: url("/fonts/sora-latin-v17.woff2") format("woff2"); }
-    @font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("/fonts/dm-sans-latin-v17.woff2") format("woff2"); }
+    @font-face { font-family: "Sora"; font-style: normal; font-weight: 600 700; font-display: swap; src: url("/sora-latin-v17.woff2") format("woff2"); }
+    @font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("/dm-sans-latin-v17.woff2") format("woff2"); }
     :root { --body-background-color: #FFFFFF; --body-text-color: #12262B; --card-background-color: #FFFFFF;
     --nav-background-color: #0B3C46; --nav-border-bottom-color: #0B3C46; --nav-current-border-bottom-color: #FF6A4D;
     --card-border-color: #D3E3E0; --down-border-left-color: #C8372D; --down-background-color: #FDECEA;

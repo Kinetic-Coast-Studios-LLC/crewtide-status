@@ -27,7 +27,7 @@ The org keeps the built-in Actions token read-only by default, so each workflow 
 
 ## Look and search engines
 Crewtide colors and self-hosted fonts (Sora, DM Sans, SIL OFL) live in `.upptimerc.yml` (`css`) and `assets/`.
-`assets/` is copied to the site root: `robots.txt` (Disallow: /), `favicon.svg`, `logo.svg`, `fonts/`.
+`assets/` is copied to the site root: `robots.txt` (Disallow: /), `favicon.svg`, `logo.svg`, the two font files (no subfolders: Upptime's copy step fails on them).
 Every page carries `<meta name="robots" content="noindex, nofollow">`. Keep both.
 
 ## DNS
