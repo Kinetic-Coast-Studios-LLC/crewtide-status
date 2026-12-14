@@ -44,8 +44,13 @@ status-website:
       content: noindex, nofollow
     - name: theme-color
       content: "#0B3C46"
+  # Error reporting (Sentry project crewtide-status, Dec 13, 2026). The loader key is the public DSN key: it is in
+  # every visitor's browser anyway, and the project's Allowed Domains accept status.crewtide.app only. GitHub Pages
+  # has no deploy step to inject it, so this is the one site where the key is in git (recorded exception).
   customHeadHtml: >-
     <meta name="robots" content="noindex, nofollow">
+    <script>window.sentryOnLoad = function () { Sentry.init({ environment: "prod", release: "crewtide-status@1", sendDefaultPii: false, tracesSampleRate: 0, beforeSend: function (e) { delete e.user; return e; } }); };</script>
+    <script src="https://js.sentry-cdn.com/4be325628eec15133463c484fe464e33.min.js" crossorigin="anonymous"></script>
   css: >-
     @font-face { font-family: "Sora"; font-style: normal; font-weight: 600 700; font-display: swap; src: url("/sora-latin-v17.woff2") format("woff2"); }
     @font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("/dm-sans-latin-v17.woff2") format("woff2"); }
